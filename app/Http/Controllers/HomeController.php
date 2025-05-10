@@ -2,11 +2,6 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\Request;
-
-// app/Http/Controllers/HomeController.php
-namespace App\Http\Controllers;
-
 use App\Models\Banner;
 use App\Models\Feature;
 use App\Models\About;
