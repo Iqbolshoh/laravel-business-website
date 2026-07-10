@@ -104,7 +104,7 @@
         <h1 class="heading">Premium Programming Solutions</h1>
         <p class="description">Building the future with cutting-edge code and innovative technologies</p>
         <div class="cta-buttons">
-            <a href="tel:+998997799333" class="btn">
+            <a href="tel:+998776030033" class="btn">
                 <span class="btn-icon"><i class="fa-solid fa-phone"></i></span>
                 Call Us
             </a>
@@ -112,7 +112,7 @@
                 <span class="btn-icon"><i class="fa-solid fa-globe"></i></span>
                 Visit Website
             </a>
-            <a href="https://t.me/templates_uz_support" class="btn">
+            <a href="https://t.me/+998776030033" class="btn">
                 <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
                 Free Consultation
             </a>

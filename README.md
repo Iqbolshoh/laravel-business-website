@@ -100,13 +100,13 @@ This project is open-source and available under the **MIT License**.
         </a>
       </td>
       <td>
-        <a href="https://t.me/templates_uz_support" target="_blank">
+        <a href="https://t.me/+998776030033" target="_blank">
           <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/telegram.svg"
                height="40" width="40" alt="Telegram" title="Telegram" />
         </a>
       </td>
       <td>
-        <a href="https://wa.me/998997799333" target="_blank">
+        <a href="https://wa.me/998776030033" target="_blank">
           <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/whatsapp.svg"
                height="40" width="40" alt="WhatsApp" title="WhatsApp" />
         </a>
