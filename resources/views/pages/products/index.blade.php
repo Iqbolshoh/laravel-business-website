@@ -45,7 +45,7 @@
                                         <img src="{{ asset('storage/' . $imageUrl) }}" class="img-fluid" alt="">
                                         <div class="portfolio-info">
                                             <h4>{{ $product->product_name }}</h4>
-                                            <p>{!!  Str::limit($product->description, 400) !!}</p>
+                                            <p>{{ Str::limit(strip_tags($product->description), 400) }}</p>
                                         </div>
                                     </a>
                                 </div>

@@ -20,6 +20,7 @@
     <!-- End Page Title -->
 
     <!-- Skills Section -->
+    @if ($service_sections->isNotEmpty())
     <section id="skills" class="skills section">
         <div class="container section-title" data-aos="fade-up">
             <h2>{{ $service_sections[0]->title }}</h2>
@@ -58,6 +59,7 @@
             </div>
         </div>
     </section>
+    @endif
 
     <!-- Services Section -->
     <section id="services" class="services section">
