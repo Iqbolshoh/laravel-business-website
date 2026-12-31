@@ -27,25 +27,25 @@
 
                 <div class="col-lg-6 col-md-6">
                     <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up">
-                        <i class="<?= $socialLinks[1]->icon ?>"></i>
-                        <h3><?= $socialLinks[1]->title ?></h3>
-                        <p><?= $socialLinks[1]->value ?></p>
+                        <i class="{{ $socialLinks[1]->icon }}"></i>
+                        <h3>{{ $socialLinks[1]->title }}</h3>
+                        <p>{{ $socialLinks[1]->value }}</p>
                     </div>
                 </div>
 
                 <div class="col-lg-3 col-md-6">
                     <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up">
-                        <i class="<?= $socialLinks[2]->icon ?>"></i>
-                        <h3><?= $socialLinks[2]->title ?></h3>
-                        <p><?= $socialLinks[2]->value ?></p>
+                        <i class="{{ $socialLinks[2]->icon }}"></i>
+                        <h3>{{ $socialLinks[2]->title }}</h3>
+                        <p>{{ $socialLinks[2]->value }}</p>
                     </div>
                 </div>
 
                 <div class="col-lg-3 col-md-6">
                     <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up">
-                        <i class="<?= $socialLinks[3]->icon ?>"></i>
-                        <h3><?= $socialLinks[3]->title ?></h3>
-                        <p><?= $socialLinks[3]->value ?></p>
+                        <i class="{{ $socialLinks[3]->icon }}"></i>
+                        <h3>{{ $socialLinks[3]->title }}</h3>
+                        <p>{{ $socialLinks[3]->value }}</p>
                     </div>
                 </div>
 
@@ -75,25 +75,35 @@
                         </div>
                     @endif
 
+                    @if($errors->any())
+                        <div class="alert alert-danger">
+                            <ul class="mb-0">
+                                @foreach($errors->all() as $error)
+                                    <li>{{ $error }}</li>
+                                @endforeach
+                            </ul>
+                        </div>
+                    @endif
+
                     <form action="{{ route('send_message') }}" method="POST" class="php-email-form" id="contactForm"
                         data-aos="fade-up">
                         @csrf
                         <div class="row gy-4">
                             <div class="col-md-6">
-                                <input type="text" name="name" class="form-control" placeholder="Your Name" required
+                                <input type="text" name="name" value="{{ old('name') }}" class="form-control" placeholder="Your Name" required
                                     maxlength="255">
                             </div>
                             <div class="col-md-6">
-                                <input type="email" class="form-control" name="email" placeholder="Your Email" required
+                                <input type="email" class="form-control" name="email" value="{{ old('email') }}" placeholder="Your Email" required
                                     maxlength="255">
                             </div>
                             <div class="col-md-12">
-                                <input type="text" class="form-control" name="subject" placeholder="Subject" required
+                                <input type="text" class="form-control" name="subject" value="{{ old('subject') }}" placeholder="Subject" required
                                     maxlength="255">
                             </div>
                             <div class="col-md-12">
                                 <textarea class="form-control" name="message" rows="6" placeholder="Message"
-                                    required></textarea>
+                                    required>{{ old('message') }}</textarea>
                             </div>
                             <div class="col-md-12 text-center">
                                 <button type="submit">Send Message</button>

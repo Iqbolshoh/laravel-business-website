@@ -47,9 +47,12 @@
                 const links = document.querySelectorAll("#navmenu ul li a"),
                     currentUrl = window.location.pathname;
                 links.forEach(link => {
-                    link.getAttribute("href") === currentUrl
-                        ? link.classList.add("active")
-                        : link.classList.remove("active");
+                    const href = link.getAttribute("href");
+                    // Highlight the section for nested pages too, e.g. /news/1 -> News
+                    const isActive = href === "/"
+                        ? currentUrl === "/"
+                        : currentUrl === href || currentUrl.startsWith(href + "/");
+                    link.classList.toggle("active", isActive);
                 });
             </script>
 
