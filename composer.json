@@ -1,9 +1,9 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "iqbolshoh/laravel-business-website",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": ["laravel", "framework"],
+    "description": "Company website with a Filament admin panel, built with Laravel 12 and Bootstrap 5.",
+    "keywords": ["laravel", "filament", "business-website", "bootstrap"],
     "license": "MIT",
     "require": {
         "php": "^8.2",
