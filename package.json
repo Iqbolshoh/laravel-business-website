@@ -1,4 +1,5 @@
 {
+    "name": "laravel-business-website",
     "private": true,
     "type": "module",
     "scripts": {
