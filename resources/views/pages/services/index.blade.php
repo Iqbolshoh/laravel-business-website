@@ -30,7 +30,7 @@
             <div class="row">
                 <div class="col-lg-6 d-flex align-items-center">
                     <img src="{{ asset('storage/' . $service_sections[0]->image) }}" class="img-fluid"
-                        alt="Mahsulotlarimiz">
+                        alt="Our products">
                 </div>
 
                 <div class="col-lg-6 pt-4 pt-lg-0 content">
